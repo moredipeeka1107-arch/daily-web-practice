@@ -1,0 +1,58 @@
+# HTML – Basic Structure & Elements
+
+## 1. Basic Structure of HTML
+Every HTML document follows a basic structure:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+  <body>
+    Your code goes here
+  </body>
+</html>
+```
+
+- `<!DOCTYPE html>` – Declares HTML5.
+- `<html>` – Root element of the document.
+- `<head>` – Contains page information and metadata.
+- `<body>` – Contains visible webpage content.
+
+## 2. Heading Element
+- `<h1>` defines the **main heading** of a webpage.
+- Example: `<h1>Tourism</h1>`
+
+## 3. Paragraph Element
+- `<p>` defines a paragraph.
+- Start tag: `<p>`
+- End tag: `</p>`
+- Example: `<p>Plan your trip.</p>`
+
+## 4. Button Element
+- `<button>` creates a clickable button.
+- Start tag: `<button>`
+- End tag: `</button>`
+- Example: `<button>Get Started</button>`
+
+## 5. Combined HTML Example
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+  <body>
+    <h1>Tourism</h1>
+    <p>Plan your trip wherever you want to go.</p>
+    <button>Get Started</button>
+  </body>
+</html>
+```
+
+**Quick Revision:**
+- `<h1>` → Main heading
+- `<p>` → Paragraph
+- `<button>` → Clickable button
+- `<head>` → Page information
+- `<body>` → Visible webpage content
