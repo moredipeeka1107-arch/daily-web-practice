@@ -1,7 +1,8 @@
-# HTML – Basic Structure & Elements
+# HTML – BASIC STRUCTURE & ELEMENTS
 
 ## 1. Basic Structure of HTML
-Every HTML document follows a basic structure:
+
+Every HTML document follows a standard structure.
 
 ```html
 <!DOCTYPE html>
@@ -14,28 +15,43 @@ Every HTML document follows a basic structure:
 </html>
 ```
 
+**Important Tags:**
 - `<!DOCTYPE html>` – Declares HTML5.
-- `<html>` – Root element of the document.
-- `<head>` – Contains page information and metadata.
-- `<body>` – Contains visible webpage content.
+- `<html>` – Root element of the webpage.
+- `<head>` – Contains webpage information and metadata.
+- `<body>` – Contains all visible webpage content.
 
 ## 2. Heading Element
-- `<h1>` defines the **main heading** of a webpage.
-- Example: `<h1>Tourism</h1>`
+
+The `<h1>` element defines the **main heading** of a webpage.
+
+**Example:**
+```html
+<h1>Tourism</h1>
+```
 
 ## 3. Paragraph Element
-- `<p>` defines a paragraph.
+
+The `<p>` element defines a paragraph.
+
+**Syntax:**
+```html
+<p>Your paragraph goes here</p>
+```
+
 - Start tag: `<p>`
 - End tag: `</p>`
-- Example: `<p>Plan your trip.</p>`
 
 ## 4. Button Element
-- `<button>` creates a clickable button.
-- Start tag: `<button>`
-- End tag: `</button>`
-- Example: `<button>Get Started</button>`
 
-## 5. Combined HTML Example
+The `<button>` element creates a clickable button.
+
+**Example:**
+```html
+<button>Get Started</button>
+```
+
+## 5. Combined Example
 
 ```html
 <!DOCTYPE html>
@@ -50,9 +66,15 @@ Every HTML document follows a basic structure:
 </html>
 ```
 
-**Quick Revision:**
-- `<h1>` → Main heading
-- `<p>` → Paragraph
-- `<button>` → Clickable button
-- `<head>` → Page information
-- `<body>` → Visible webpage content
+## QUICK REVISION
+
+| Element | Purpose |
+|---|---|
+| `<html>` | Root element |
+| `<head>` | Page information |
+| `<body>` | Visible content |
+| `<h1>` | Main heading |
+| `<p>` | Paragraph |
+| `<button>` | Clickable button |
+
+**INTERVIEW POINT:** An HTML element generally consists of a start tag, content, and an end tag. Some elements, such as `<img>`, are void elements and don't have closing tags.
